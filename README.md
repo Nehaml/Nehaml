@@ -2,7 +2,7 @@
 
 Engineer (Electronics & Telecommunication) who likes turning hard maths into things you can see, run and break.
 
-By day I hussle. By night I build small, experiments at the edge of **cryptography**, **number theory** and **signal processing**.
+During day I work. By night I build small, experiments at the edge of **cryptography**, **number theory** and **signal processing**.
 
 ### 🔭 Projects
 
